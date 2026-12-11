@@ -11,7 +11,7 @@
   "repository": "https://github.com/SoloInvesting/stocks-team-plugin",
   "license": "MIT",
   "keywords": ["sec", "edgar", "financial-statements", "10-k", "10-q", "8-k", "insider-trades", "fundamentals", "finance"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://stocks.team/mcp",
   "supportUrl": "https://stocks.team/contact",
   "privacyPolicyUrl": "https://stocks.team/privacy",
