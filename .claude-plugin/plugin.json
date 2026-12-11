@@ -1,0 +1,22 @@
+{
+  "name": "stocks-team",
+  "displayName": "stocks.team SEC evidence",
+  "version": "1.0.0",
+  "description": "Company financials from SEC filings, each figure linked to the filing it came from: statements, ratios, growth, TTM, 8-K events, insider trades and valuation from a price you supply. Connects Claude to the stocks.team hosted MCP server and teaches it to answer with the evidence. Needs a paid stocks.team plan.",
+  "author": {
+    "name": "stocks.team",
+    "url": "https://stocks.team"
+  },
+  "homepage": "https://stocks.team/mcp",
+  "repository": "https://github.com/SoloInvesting/stocks-team-plugin",
+  "license": "MIT",
+  "keywords": ["sec", "edgar", "financial-statements", "10-k", "10-q", "8-k", "insider-trades", "fundamentals", "finance"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://stocks.team/mcp",
+  "supportUrl": "https://stocks.team/contact",
+  "privacyPolicyUrl": "https://stocks.team/privacy",
+  "termsOfServiceUrl": "https://stocks.team/terms",
+  "network": {
+    "hosts": ["stocks.team"]
+  }
+}

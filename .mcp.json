@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stocks-team": {
+      "type": "http",
+      "url": "https://stocks.team/mcp/remote"
+    }
+  }
+}

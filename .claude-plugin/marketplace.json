@@ -1,0 +1,15 @@
+{
+  "name": "stocks-team",
+  "owner": {
+    "name": "stocks.team"
+  },
+  "metadata": {
+    "description": "The stocks.team plugin for Claude: SEC financial data with its evidence."
+  },
+  "plugins": [
+    {
+      "name": "stocks-team",
+      "source": "./"
+    }
+  ]
+}
