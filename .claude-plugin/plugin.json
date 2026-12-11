@@ -15,8 +15,5 @@
   "documentationUrl": "https://stocks.team/mcp",
   "supportUrl": "https://stocks.team/contact",
   "privacyPolicyUrl": "https://stocks.team/privacy",
-  "termsOfServiceUrl": "https://stocks.team/terms",
-  "network": {
-    "hosts": ["stocks.team"]
-  }
+  "termsOfServiceUrl": "https://stocks.team/terms"
 }
